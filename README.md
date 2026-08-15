@@ -22,24 +22,6 @@ ou
 ```bash
 python src/main.py
 ```
-
-Enviar para o GitHub
-1. Inicialize o repositório (se ainda não tiver um):
-
-```bash
-git init
-git add .
-git commit -m "Inicial: Jogo da Velha - Python Essentials 1"
-```
-
-2. Crie um repositório no GitHub e depois associe-o e envie:
-
-```bash
-git remote add origin https://github.com/SEU_USUARIO/REPO.git
-git branch -M main
-git push -u origin main
-```
-
 Dependências
 - Nenhuma dependência externa além da biblioteca padrão do Python.
 
